@@ -41,10 +41,6 @@ Multiple ESP32 nodes, each with a DHT11 temperature/humidity sensor, run a light
 └── README.md
 ```
 
-## My Contribution
-
-I built the entire backend (`Backend/app.py`, `Backend/a.py`): the MongoDB integration, the change-stream-based ingestion pipeline, the decryption logic, and the Flask REST API. The ESP32 firmware (leader election, sensing, and edge encryption) was built by my teammate.
-
 ## Getting Started
 
 ### Backend
