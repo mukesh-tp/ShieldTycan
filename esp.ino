@@ -2,13 +2,13 @@
 #include <PubSubClient.h>
 #include <DHT.h>
 
-const char* ssid = "kavin";
-const char* password = "nghs3333";
-const char* mqtt_server = "your ip addresss";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
+const char* mqtt_server = "YOUR_MQTT_BROKER_IP";
 const int mqtt_port = 1883;
 //const char* mqtt_username = "mqtt_username";
 //const char* mqtt_password = "mqtt_password";
-const char *key = "ThisSecretKeyIsVerySecret";
+const char *key = "YOUR_SHARED_ENCRYPTION_KEY"; // must match SHIELDTYCAN_KEY used by the backend
 
 WiFiClient espClient;
 PubSubClient client(espClient);
